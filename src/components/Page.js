@@ -13,6 +13,7 @@ import Tabs from '@material-ui/core/Tabs'
 import Tab from '@material-ui/core/Tab'
 import DiscoveryInfo from './data/discovery/DiscoveryInfo'
 import AEMODiscoveryInfo from './data/discovery/AEMODiscoveryInfo'
+import DecommissionBanner from './banner'
 
 const useStyles = makeStyles(theme => ({
   hidden: {
@@ -30,6 +31,7 @@ function Page() {
   
   return (
     <Container maxWidth={false}>
+      <DecommissionBanner/>
       <Header title='Product Comparator (demo)'/>
       <DataSourcePanel/>
       <ConsolePanel/>
